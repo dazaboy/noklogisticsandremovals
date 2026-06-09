@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Get a free quote from NOK Logistics & Removals for your transport and logistics needs.">
+  <meta property="og:title" content="Request a Quote - NOK Logistics & Removals">
+  <meta property="og:description" content="Get a free, no-obligation quote for your logistics and transport needs.">
+  <title>Request a Quote - NOK Logistics & Removals</title>
+  <link rel="icon" type="image/png" href="assets/images/logo.png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="shortcut icon" href="assets/images/logo.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/images/logo.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/images/logo.png">
+  <link rel="icon" type="image/png" sizes="192x192" href="assets/images/logo.png">
+  <meta name="msapplication-TileImage" content="assets/images/logo.png">
+  <meta name="msapplication-TileColor" content="#0a0a0a">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body class="bg-black" data-page="quote">
+  <a href="#main" class="skip-link">Skip to main content</a>
+  <div id="siteLoader" class="loader" role="status" aria-label="Loading"></div>
+  <div id="alertRegion" class="sr-only" aria-live="polite"></div>
+  <!-- Navigation -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <div class="nav-logo">
+        <img src="assets/images/logo.png" alt="NOK Logistics Logo">
+        <span class="hidden sm:inline">NOK Logistics</span>
+      </div>
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="services.html" class="nav-link">Services</a></li>
+        <li><a href="sadc-coverage.html" class="nav-link">SADC Coverage</a></li>
+        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      <div class="hamburger">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </nav>
+
+  <main id="main">
+  <!-- Page Header -->
+  <section class="hero hero--truck-a hero--short">
+    <div class="hero-content">
+      <h1 data-aos="fade-up">Get Your Free Quote</h1>
+      <p data-aos="fade-up" data-aos-delay="100">No-obligation quotation for your transport and logistics needs</p>
+    </div>
+  </section>
+
+  <!-- Quote Form Section -->
+  <section>
+    <div class="container">
+      <div class="center-xl">
+        <div class="grid-2">
+          <!-- Benefits -->
+          <div data-animation="fadeInUp">
+            <h2 class="mb-2">Why Request a Quote?</h2>
+            <div class="info-box">
+              <h4 class="mb-0-5"><i class="fas fa-check-circle icon-inline"></i>Accurate Pricing</h4>
+              <p>Get competitive rates based on your specific logistics needs.</p>
+            </div>
+            <div class="info-box">
+              <h4 class="mb-0-5"><i class="fas fa-check-circle icon-inline"></i>No Hidden Costs</h4>
+              <p>Transparent pricing with all costs included in your quote.</p>
+            </div>
+            <div class="info-box">
+              <h4 class="mb-0-5"><i class="fas fa-check-circle icon-inline"></i>Quick Response</h4>
+              <p>Receive your quote within 2 hours during business hours.</p>
+            </div>
+            <div class="info-box">
+              <h4 class="mb-0-5"><i class="fas fa-check-circle icon-inline"></i>Custom Solutions</h4>
+              <p>Tailored logistics solutions for your specific requirements.</p>
+            </div>
+            <div class="info-box">
+              <h4 class="mb-0-5"><i class="fas fa-check-circle icon-inline"></i>Professional Team</h4>
+              <p>Expert consultants ready to assist with your logistics planning.</p>
+            </div>
+          </div>
+
+          <!-- Quote Form -->
+          <div data-animation="slideInRight">
+            <h2 class="mb-1-5">Quote Request Form</h2>
+            <form id="quoteForm" class="form-card">
+              <div class="form-group">
+                <label for="fullName">Full Name *</label>
+                <input type="text" id="fullName" name="fullName" required>
+              </div>
+
+              <div class="form-group">
+                <label for="company">Company Name *</label>
+                <input type="text" id="company" name="company" required>
+              </div>
+
+              <div class="form-group">
+                <label for="phone">Phone Number *</label>
+                <input type="tel" id="phone" name="phone" required>
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email Address *</label>
+                <input type="email" id="email" name="email" required>
+              </div>
+
+              <div class="form-group">
+                <label for="pickupLocation">Pickup Location *</label>
+                <input type="text" id="pickupLocation" name="pickupLocation" placeholder="e.g., Johannesburg, South Africa" required>
+              </div>
+
+              <div class="form-group">
+                <label for="destination">Destination *</label>
+                <input type="text" id="destination" name="destination" placeholder="e.g., Harare, Zimbabwe" required>
+              </div>
+
+              <div class="form-group">
+                <label for="goodsType">Type of Goods *</label>
+                <select id="goodsType" name="goodsType" required>
+                  <option value="">-- Select --</option>
+                  <option value="furniture">Furniture</option>
+                  <option value="appliances">Appliances</option>
+                  <option value="machinery">Machinery</option>
+                  <option value="electronics">Electronics</option>
+                  <option value="documents">Documents/Archives</option>
+                  <option value="fragile">Fragile Items</option>
+                  <option value="household">Household Goods</option>
+                  <option value="commercial">Commercial Products</option>
+                  <option value="other">Other</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="weight">Estimated Weight (kg) *</label>
+                <input type="number" id="weight" name="weight" placeholder="e.g., 500" required>
+              </div>
+
+              <div class="form-group">
+                <label for="dimensions">Dimensions (L x W x H in meters)</label>
+                <input type="text" id="dimensions" name="dimensions" placeholder="e.g., 2m x 1.5m x 1m">
+              </div>
+
+              <div class="form-group">
+                <label for="urgency">Timeline *</label>
+                <select id="urgency" name="urgency" required>
+                  <option value="">-- Select --</option>
+                  <option value="urgent">Urgent (24-48 hours)</option>
+                  <option value="week">Within a Week</option>
+                  <option value="flexible">Flexible (No specific deadline)</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="message">Additional Details / Special Requirements</label>
+                <textarea id="message" name="message" placeholder="Tell us more about your logistics needs..."></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block">
+                <i class="fas fa-paper-plane"></i> Request Quote
+              </button>
+              <p class="gallery-caption">Your information is safe with us. We'll contact you shortly with your quote.</p>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Service Options -->
+  <section class="bg-accent">
+    <div class="container">
+      <div class="section-title">
+        <h2>Common Services & Rates</h2>
+        <div class="divider"></div>
+        <p>Typical pricing for common logistics services. Contact us for exact quotes based on your needs.</p>
+      </div>
+      <div class="grid-3">
+          <div class="card" data-animation="fadeInUp">
+          <h3 class="card-title"><i class="fas fa-truck"></i> Local Delivery</h3>
+          <p class="card-text">Same-day or next-day delivery within Johannesburg and surrounding areas.</p>
+          <p class="price-note">Starting from R500</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <h3 class="card-title"><i class="fas fa-road"></i> Long Distance</h3>
+          <p class="card-text">Professional transport across South Africa with GPS tracking included.</p>
+          <p class="price-note">From R5/km</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <h3 class="card-title"><i class="fas fa-globe"></i> Cross-Border</h3>
+          <p class="card-text">SADC regional deliveries with customs handling and documentation.</p>
+          <p class="price-note">Quote on request</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <h3 class="card-title"><i class="fas fa-home"></i> Household Removal</h3>
+          <p class="card-text">Professional packing, loading, and moving of household items.</p>
+          <p class="price-note">From R3,000</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <h3 class="card-title"><i class="fas fa-building"></i> Office Move</h3>
+          <p class="card-text">Commercial moving with minimal business disruption.</p>
+          <p class="price-note">From R5,000</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <h3 class="card-title"><i class="fas fa-van-shuttle"></i> Truck Hire</h3>
+          <p class="card-text">Flexible hourly or daily truck rental with professional drivers.</p>
+          <p class="price-note">From R400/hour</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- How It Works -->
+  <section>
+    <div class="container">
+      <div class="section-title">
+        <h2>How Our Quote Process Works</h2>
+        <div class="divider"></div>
+      </div>
+      <div class="grid-4">
+        <div class="card" data-animation="fadeInUp">
+          <div class="card-icon step-icon">1</div>
+          <h3 class="card-title">Submit Request</h3>
+          <p class="card-text">Fill out the quote form with your logistics details and requirements.</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <div class="card-icon step-icon">2</div>
+          <h3 class="card-title">We Review</h3>
+          <p class="card-text">Our team analyzes your requirements and prepares an accurate quote.</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <div class="card-icon step-icon">3</div>
+          <h3 class="card-title">Quick Response</h3>
+          <p class="card-text">Receive your quote via email/phone within 2 hours during business hours.</p>
+        </div>
+        <div class="card" data-animation="fadeInUp">
+          <div class="card-icon step-icon">4</div>
+          <h3 class="card-title">Book Service</h3>
+          <p class="card-text">Accept the quote and book your logistics service with confidence.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Call to Action -->
+  <section class="bg-accent text-center">
+    <div class="container">
+      <h2 data-animation="fadeInUp">Still Have Questions?</h2>
+      <p class="my-1-5-2" data-animation="fadeInUp">Our team is here to help. Contact us directly for immediate assistance.</p>
+      <div class="flex-center-gap">
+        <a href="tel:+27738700097" class="btn btn-primary">Call Now</a>
+        <a href="https://wa.me/27738700097" class="btn btn-secondary">WhatsApp</a>
+        <a href="contact.html" class="btn btn-outline">Send Email</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-content">
+      <div class="footer-section">
+        <h4>About NOK Logistics</h4>
+        <p>Professional transport and logistics services across South Africa and SADC region. Established in 2023, we're committed to reliable, safe, and efficient logistics solutions.</p>
+      </div>
+      <div class="footer-section">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="services.html">Services</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-section">
+        <h4>Contact Information</h4>
+        <p><strong>Phone:</strong> <a href="tel:+27738700097">+27 73 870 0097</a></p>
+        <p><strong>Address:</strong> 8016 Thanga Street, Windmill Park X17, Boksburg, Gauteng 1459, South Africa</p>
+        <p><strong>Email:</strong> <a href="mailto:contact@noklogistics.co.za">contact@noklogistics.co.za</a></p>
+      </div>
+      <div class="footer-section">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="https://facebook.com/noklogistics" class="social-icon" title="Facebook">
+            <i class="fab fa-facebook-f"></i>
+          </a>
+          <a href="https://linkedin.com/company/noklogistics" class="social-icon" title="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+          </a>
+          <a href="https://wa.me/27738700097" class="social-icon whatsapp-btn" title="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+          </a>
+          <a href="tel:+27738700097" class="social-icon" title="Call Us">
+            <i class="fas fa-phone"></i>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2024 NOK Logistics & Removals (Pty) Ltd. All rights reserved.</p>
+      <p>Designed for Premium Service Excellence across SADC Region</p>
+    </div>
+  </footer>
+  </main>
+
+  <!-- Scroll to Top Button -->
+  <button id="scrollToTop" class="scroll-to-top" title="Back to top">
+    <i class="fas fa-arrow-up"></i>
+  </button>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>

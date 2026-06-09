@@ -1,0 +1,21 @@
+# OS files
+.DS_Store
+Thumbs.db
+
+# Node
+node_modules/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Env
+.env
+
+# Generated images/icons
+assets/images/*.ico
+assets/images/*.webp
+assets/images/*-400w.jpg
+assets/images/*-800w.jpg
+assets/images/*-1200w.jpg
